@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohit Rawat | Graphic & Instructional Designer</title>
+    <meta
+      name="description"
+      content="Portfolio website for Mohit Rawat, Graphic Designer and Instructional Designer at Byteshakti."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="floating-leaves" aria-hidden="true">
+      <span class="leaf leaf-1"></span>
+      <span class="leaf leaf-2"></span>
+      <span class="leaf leaf-3"></span>
+      <span class="leaf leaf-4"></span>
+      <span class="leaf leaf-5"></span>
+      <span class="leaf leaf-6"></span>
+      <span class="leaf leaf-7"></span>
+    </div>
+
+    <div class="page-shell">
+      <header class="site-header glass-panel">
+        <a class="brand" href="#home">
+          <span class="brand-mark">MR</span>
+          <span class="brand-text">Mohit Rawat</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">Graphic &amp; Instructional Designer</p>
+            <h1 class="reveal">Calm visuals. Clear ideas. Thoughtful design.</h1>
+            <p class="hero-text reveal">
+              Mohit Rawat, design intern at Byteshakti. I create visual work across
+              graphics, learning, and 3D practice.
+            </p>
+
+            <div class="hero-actions reveal">
+              <a class="button button-primary" href="#projects">View Projects</a>
+              <a class="button button-secondary" href="#contact">Let's Connect</a>
+            </div>
+
+            <div class="hero-metrics reveal">
+              <div class="metric-chip glass-panel">
+                <strong>4</strong>
+                <span>Core Tools</span>
+              </div>
+              <div class="metric-chip glass-panel">
+                <strong>3</strong>
+                <span>3D Projects</span>
+              </div>
+              <div class="metric-chip glass-panel">
+                <strong>1</strong>
+                <span>Design Focus</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-card glass-panel reveal">
+            <div class="hero-card-top">
+              <span class="status-dot"></span>
+              <span>Currently at Byteshakti</span>
+            </div>
+            <div class="hero-highlights">
+              <article>
+                <strong>Visual</strong>
+                <p>Clean graphics and layout thinking.</p>
+              </article>
+              <article>
+                <strong>Learning</strong>
+                <p>Simple, learner-friendly content structure.</p>
+              </article>
+              <article>
+                <strong>3D Practice</strong>
+                <p>Blender experiments with form and lighting.</p>
+              </article>
+            </div>
+          </aside>
+        </section>
+
+        <section class="about section" id="about">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Design with clarity, structure, and a calm visual voice.</h2>
+          </div>
+
+          <div class="about-grid">
+            <article class="glass-panel about-card reveal">
+              <span class="about-label">Approach</span>
+              <p>Minimal visuals, clean hierarchy, and steady attention to detail.</p>
+            </article>
+            <article class="glass-panel about-card reveal">
+              <span class="about-label">Work Style</span>
+              <p>Graphic design, instructional design, and hands-on creative practice.</p>
+            </article>
+            <article class="glass-panel about-card reveal">
+              <span class="about-label">Current Role</span>
+              <p>Design intern at Byteshakti, building stronger visual communication skills.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="skills section" id="skills">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Skills</p>
+            <h2>Core tools in my current workflow.</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card glass-panel reveal">
+              <div class="skill-icon">Ae</div>
+              <h3>Adobe After Effects</h3>
+              <p>Motion and transitions.</p>
+            </article>
+            <article class="skill-card glass-panel reveal">
+              <div class="skill-icon">Ai</div>
+              <h3>Adobe Illustrator</h3>
+              <p>Vector graphics and layouts.</p>
+            </article>
+            <article class="skill-card glass-panel reveal">
+              <div class="skill-icon">St</div>
+              <h3>Articulate Storyline</h3>
+              <p>Interactive learning screens.</p>
+            </article>
+            <article class="skill-card glass-panel reveal">
+              <div class="skill-icon">3D</div>
+              <h3>Blender</h3>
+              <p>Modeling, materials, and renders.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="projects section" id="projects">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Portfolio</p>
+            <h2>Selected work and creative practice.</h2>
+          </div>
+
+          <div class="projects-toolbar glass-panel reveal">
+            <p>
+              Visual work, practice builds, and portfolio pieces.
+            </p>
+            <span class="toolbar-badge" id="projectCount">0 Projects</span>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+        </section>
+
+        <section class="contact section" id="contact">
+          <div class="contact-panel glass-panel reveal">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Open to design and creative opportunities.</h2>
+              <p>Email me for freelance, internship, or portfolio conversations.</p>
+            </div>
+
+            <a class="button button-primary" href="mailto:moh4rawat@gmail.com">
+              Email Mohit
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="project-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="project-modal__backdrop" id="modalBackdrop"></div>
+      <div class="project-modal__panel glass-panel" role="document">
+        <button class="project-modal__close" id="modalClose" aria-label="Close project details">
+          &times;
+        </button>
+        <div class="project-modal__content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="projects.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
